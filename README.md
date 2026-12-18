@@ -1,8 +1,8 @@
 # Trusteed: control and proof for agentic commerce, on the merchant side
 
-Trusteed lets you decide what an AI agent may do in your store, ask for human approval before a purchase goes ahead, and check a signed receipt outside Trusteed. Trusteed never handles your money.
+Trusteed lets you decide what an AI agent may do in your store, ask for human approval before a purchase goes ahead, and check a signed receipt outside Trusteed. We never handles your money.
 
-Trusteed es control y prueba para el comercio con agentes, del lado del comercio: decides qué puede hacer un agente de IA en tu tienda, pides aprobación humana antes de una compra y compruebas un recibo firmado sin depender de Trusteed. Trusteed nunca toca tu dinero.
+Trusteed es control y prueba para el comercio con agentes, del lado del comercio: decides qué puede hacer un agente de IA en tu tienda, pides aprobación humana antes de una compra y compruebas un recibo firmado sin depender de Trusteed. nunca tocamos tu dinero.
 
 ## Repositories
 
