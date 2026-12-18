@@ -24,3 +24,23 @@ Status words: Available, Guided onboarding (we set it up with you), Planned, In 
 - Agencies and integrators: https://trusteed.xyz/en/partners
 
 En español: es gratuito hoy. Si las condiciones cambian, te avisamos con 90 días de antelación y puedes descargar tus recibos y registros y desconectarte sin coste ([salida](https://trusteed.xyz/es/trust/exit)). Comprueba primero tu tienda: <https://trusteed.xyz/es/audit>. Agencias e integradores: <https://trusteed.xyz/es/partners>. Estados arriba: los plugins «Con acompañamiento» (Odoo: última versión aún sin verificar en un Odoo real); verificador y developer-mcp «Disponible» (herramientas de documentación, solo lectura).
+
+## Verify us
+
+- [security.txt](https://trusteed.xyz/.well-known/security.txt): how to report a vulnerability.
+- [SECURITY.md](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/blob/main/SECURITY.md): security policy of the verifier.
+- [conformance/](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/tree/main/conformance): conformance vectors of the verifier.
+- [test-vectors/](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/tree/main/test-vectors): valid and invalid test vectors of the verifier.
+- [SPEC.md](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/blob/main/SPEC.md): specification.
+- [trusteed-capabilities.json](https://trusteed.xyz/.well-known/trusteed-capabilities.json): signed capabilities registry.
+- [Known limitations](https://trusteed.xyz/en/limitations)
+
+## Verifícanos
+
+- [security.txt](https://trusteed.xyz/.well-known/security.txt): cómo informar de una vulnerabilidad.
+- [SECURITY.md](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/blob/main/SECURITY.md): política de seguridad del verificador.
+- [conformance/](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/tree/main/conformance): vectores de conformidad del verificador.
+- [test-vectors/](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/tree/main/test-vectors): vectores de prueba válidos e inválidos del verificador.
+- [SPEC.md](https://github.com/Trusteedxyz/Trust-Receipt-Verifier/blob/main/SPEC.md): especificación.
+- [trusteed-capabilities.json](https://trusteed.xyz/.well-known/trusteed-capabilities.json): registro firmado de capacidades.
+- [Limitaciones conocidas](https://trusteed.xyz/es/limitations)
