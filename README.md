@@ -8,9 +8,9 @@ Trusteed es control y prueba para el comercio con agentes, del lado del comercio
 
 | Repository | Version | Status | Link |
 | --- | --- | --- | --- |
-| WooCommerce plugin | v2.5.21 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-woocommerce |
-| PrestaShop module | v2.3.20 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-prestashop |
-| Magento 2 module | v1.3.23 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-magento |
+| WooCommerce plugin | v2.5.23 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-woocommerce |
+| PrestaShop module | v2.3.21 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-prestashop |
+| Magento 2 module | v1.3.25 | Guided onboarding | https://github.com/Trusteedxyz/agentic-commerce-magento |
 | Odoo addon | v18.0.1.2.12 | Guided onboarding (latest version not yet verified on a live Odoo) | https://github.com/Trusteedxyz/agentic-commerce-odoo |
 | Trust-Receipt-Verifier | v0.8.0 | Available | https://github.com/Trusteedxyz/Trust-Receipt-Verifier |
 | trusteed-developer-mcp | v0.2.0 | Available (documentation tools; read-only) | https://github.com/Trusteedxyz/trusteed-developer-mcp |
